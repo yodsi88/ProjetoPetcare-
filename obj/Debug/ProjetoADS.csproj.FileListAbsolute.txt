@@ -1,0 +1,40 @@
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.csproj.AssemblyReference.cache
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.frmLogin.resources
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.frmSplash.resources
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.Properties.Resources.resources
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.csproj.GenerateResource.cache
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\bin\Debug\ProjetoADS.exe.config
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\bin\Debug\ProjetoADS.exe
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\bin\Debug\ProjetoADS.pdb
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.exe
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.pdb
+C:\Users\Aluno\source\repos\ProjetoADS\ProjetoADS\obj\Debug\ProjetoADS.frmMenuPrincipal.resources
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.csproj.AssemblyReference.cache
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.frmCliente.resources
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.frmLogin.resources
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.frmMenuPrincipal.resources
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.frmSplash.resources
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.Properties.Resources.resources
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.csproj.GenerateResource.cache
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.exe
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\obj\Debug\ProjetoADS.pdb
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\bin\Debug\ProjetoADS.exe.config
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\bin\Debug\ProjetoADS.exe
+C:\Users\Aluno\Downloads\Nova pasta\ProjetoADS\bin\Debug\ProjetoADS.pdb
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\bin\Debug\ProjetoADS.exe.config
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\bin\Debug\ProjetoADS.exe
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\bin\Debug\ProjetoADS.pdb
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.csproj.AssemblyReference.cache
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.exe.config
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.frmAnimal.resources
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.frmCliente.resources
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.frmLogin.resources
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.frmMenuPrincipal.resources
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.frmVeterinario.resources
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.Properties.Resources.resources
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.csproj.GenerateResource.cache
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.csproj.CoreCompileInputs.cache
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.exe
+C:\Users\WAF58\source\repos\PetShop\ProjetoADS\obj\Debug\ProjetoADS.pdb
